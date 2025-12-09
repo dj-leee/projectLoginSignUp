@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+    <div id="auth-forms">
+    <div>
+        <h2>1. Registrarse (Sign Up)</h2>
+        <input type="email" id="signup-email" placeholder="Correo Electrónico">
+        <input type="password" id="signup-password" placeholder="Contraseña">
+        <button id="btnSignup">Crear Cuenta</button>
+        <p id="signup-message" style="color: green;"></p>
+    </div>
+
+    <div>
+        <h2>2. Iniciar Sesión (Sign In)</h2>
+        <input type="email" id="login-email" placeholder="Correo Electrónico">
+        <input type="password" id="login-password" placeholder="Contraseña">
+        <button id="btnLogin">Entrar</button>
+        <p id="login-message" style="color: green;"></p>
+    </div>
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
